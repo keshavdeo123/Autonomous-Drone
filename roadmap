@@ -1,0 +1,33 @@
+Complete development roadmap
+Phase 1 — Pixhawk communication
+Completed
+USB, MAVROS, raw IMU and fused IMU readings.
+
+
+Phase 2 — RPLIDAR integration
+Next
+Publish laser scans and visualize them in RViz2.
+
+
+Phase 3 — RealSense integration
+Obtain colour images, depth images, camera calibration and point clouds.
+
+
+Phase 4 — SLAM and sensor calibration
+Generate maps by moving the sensor assembly around the room manually, without flying.
+
+
+Phase 5 — GPS-denied localization
+Validate continuous visual odometry and integrate it with the ArduPilot EKF.
+
+
+Phase 6 — Autonomous navigation in simulation
+Implement path planning, collision avoidance and safety behaviour.
+
+
+Phase 7 — Controlled flight testing
+Verify position hold, altitude hold and navigation in a protected test area with manual override.
+
+
+Phase 8 — Autonomous room exploration
+Automatically select unexplored areas, avoid obstacles and progressively complete the room map.
